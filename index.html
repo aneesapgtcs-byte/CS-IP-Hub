@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Home | CBSE Computer Science Teacher Portal</title>
+  <meta name="description" content="Welcome to the ultimate resource portal for CBSE Class XI & XII Computer Science (Code 083). Find chapter notes, Python programs, SQL practices, and previous board exam papers.">
+  <meta name="keywords" content="CBSE, Computer Science, Class XII, Class XI, Python Programming, SQL, Computer Networks, Stack, File Handling, CBSE 083">
+  <meta name="author" content="CBSE CS Teacher">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+
+  <!-- CDNs: Bootstrap, Bootstrap Icons, AOS, Google Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet">
+  
+  <!-- Custom Styling -->
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Injected Header/Navbar -->
+  <header></header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-glow-blob"></div>
+    <div class="hero-glow-blob-2"></div>
+    <div class="container position-relative" style="z-index: 1;">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7 text-center text-lg-start" data-aos="fade-right">
+          <span class="feature-badge">
+            <i class="bi bi-patch-check-fill text-primary"></i>
+            CBSE Computer Science (Code 083) - Classes XI & XII
+          </span>
+          <h1 class="display-4 fw-extrabold text-main mb-3" style="line-height: 1.15; font-size: calc(1.8rem + 2vw);">
+            Master <span class="text-primary">Python Coding</span> &amp; <span class="text-secondary">Database Systems</span>
+          </h1>
+          <p class="lead text-muted mb-4 col-lg-11">
+            Welcome to the ultimate learning space for high school computer science. Access chapter-wise study materials, comprehensive question banks, curated previous year papers, and interactively test your knowledge to score a perfect 100/100!
+          </p>
+          <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3">
+            <a href="study-materials.html" class="btn btn-primary-custom btn-lg"><i class="bi bi-journal-text me-2"></i>Study Materials</a>
+            <a href="question-bank.html" class="btn btn-secondary-custom btn-lg"><i class="bi bi-terminal me-2"></i>Browse Q-Bank</a>
+          </div>
+        </div>
+        <div class="col-lg-5" data-aos="fade-left">
+          <!-- Terminal/Console Mockup -->
+          <div class="card glass-card border-0 p-1 overflow-hidden" style="box-shadow: var(--shadow-lg);">
+            <div class="d-flex align-items-center px-3 py-2 bg-dark-subtle border-bottom border-secondary-subtle">
+              <div class="d-flex gap-1.5 me-3">
+                <span class="bg-danger rounded-circle" style="width: 12px; height: 12px; display: inline-block;"></span>
+                <span class="bg-warning rounded-circle mx-1" style="width: 12px; height: 12px; display: inline-block;"></span>
+                <span class="bg-success rounded-circle" style="width: 12px; height: 12px; display: inline-block;"></span>
+              </div>
+              <small class="text-muted font-monospace flex-grow-1 text-center">cbse_083_revision.py</small>
+            </div>
+            <div class="card-body p-4 font-monospace small bg-black text-success" style="height: 280px; overflow-y: auto;">
+              <p class="mb-1 text-secondary"># Python program for Board Revision</p>
+              <p class="mb-1"><span class="text-primary">def</span> <span class="text-info">board_prep</span>(students):</p>
+              <p class="mb-1">&nbsp;&nbsp;&nbsp;&nbsp;score = 0</p>
+              <p class="mb-1">&nbsp;&nbsp;&nbsp;&nbsp;<span class="text-primary">for</span> topic <span class="text-primary">in</span> ['Functions', 'Files', 'SQL', 'Networks']:</p>
+              <p class="mb-1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print(<span class="text-warning">f"Revising {topic}..."</span>)</p>
+              <p class="mb-1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;score += 25</p>
+              <p class="mb-1">&nbsp;&nbsp;&nbsp;&nbsp;<span class="text-primary">return</span> score</p>
+              <p class="mb-1">&nbsp;</p>
+              <p class="mb-1">>>> my_score = board_prep("Class XII")</p>
+              <p class="mb-1" class="text-warning">Revising Functions...</p>
+              <p class="mb-1" class="text-warning">Revising Files...</p>
+              <p class="mb-1" class="text-warning">Revising SQL...</p>
+              <p class="mb-1" class="text-warning">Revising Networks...</p>
+              <p class="mb-1">>>> print(<span class="text-warning">"Preparation Level:"</span>, my_score, <span class="text-warning">"%"</span>)</p>
+              <p class="mb-0 text-white">Preparation Level: 100 % 🚀</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dynamic Updates Slider / Ticker -->
+  <section class="py-3 border-top border-bottom border-secondary-subtle" style="background-color: var(--card-bg);">
+    <div class="container">
+      <div id="updatesCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+        <div class="carousel-inner" id="tickerContainer">
+          <!-- Populated by main.js -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Navigation Panel / Feature Cards -->
+  <section class="py-5 my-3">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="h1 fw-bold text-main">Academic Resource Dashboard</h2>
+        <p class="text-muted col-md-6 mx-auto">Explore categorized modules, practical coding manuals, and sample board examination papers compiled specifically for CBSE standards.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Card 1: Study Materials -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="card glass-card h-100 p-4">
+            <div class="card-icon-container icon-blue">
+              <i class="bi bi-journal-text"></i>
+            </div>
+            <h4 class="fw-bold text-main mb-2">Study Materials</h4>
+            <p class="text-muted small">Chapter-wise detailed notes, concepts summaries, and assignments for Class XI and XII Computer Science syllabus.</p>
+            <a href="study-materials.html" class="btn btn-secondary-custom btn-sm mt-3 align-self-start">Browse Notes <i class="bi bi-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+
+        <!-- Card 2: Question Bank -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+          <div class="card glass-card h-100 p-4">
+            <div class="card-icon-container icon-cyan">
+              <i class="bi bi-database-check"></i>
+            </div>
+            <h4 class="fw-bold text-main mb-2">Question Bank</h4>
+            <p class="text-muted small">Access interactive multiple-choice questions, case study problems, SQL queries, and CBSE Board PYQs.</p>
+            <a href="question-bank.html" class="btn btn-secondary-custom btn-sm mt-3 align-self-start">Practice Questions <i class="bi bi-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+
+        <!-- Card 3: Question Papers -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="card glass-card h-100 p-4">
+            <div class="card-icon-container icon-amber">
+              <i class="bi bi-file-earmark-ruled"></i>
+            </div>
+            <h4 class="fw-bold text-main mb-2">Question Papers</h4>
+            <p class="text-muted small">Download previous year board papers, pre-board exams, half-yearly and unit test papers in PDF formats.</p>
+            <a href="question-papers.html" class="btn btn-secondary-custom btn-sm mt-3 align-self-start">Download Papers <i class="bi bi-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+
+        <!-- Card 4: Code Repository -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+          <div class="card glass-card h-100 p-4">
+            <div class="card-icon-container icon-green">
+              <i class="bi bi-code-square"></i>
+            </div>
+            <h4 class="fw-bold text-main mb-2">Python Practice</h4>
+            <p class="text-muted small">Standard program repository covering text/binary file manipulation, stacks, and MySQL-connectivity codes.</p>
+            <a href="question-bank.html?tab=programming" class="btn btn-secondary-custom btn-sm mt-3 align-self-start">View Programs <i class="bi bi-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+
+        <!-- Card 5: Downloads -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="card glass-card h-100 p-4">
+            <div class="card-icon-container icon-cyan">
+              <i class="bi bi-download"></i>
+            </div>
+            <h4 class="fw-bold text-main mb-2">Downloads</h4>
+            <p class="text-muted small">Quick links to CBSE official curriculums, syllabus breakdowns, NCERT textbooks, and IDE download links.</p>
+            <a href="downloads.html" class="btn btn-secondary-custom btn-sm mt-3 align-self-start">Quick Downloads <i class="bi bi-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+
+        <!-- Card 6: Ask & Connect -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
+          <div class="card glass-card h-100 p-4">
+            <div class="card-icon-container icon-blue">
+              <i class="bi bi-chat-text"></i>
+            </div>
+            <h4 class="fw-bold text-main mb-2">Teacher Support</h4>
+            <p class="text-muted small">Have any curriculum queries or homework hurdles? Send inquiries directly and read the students' FAQ section.</p>
+            <a href="contact.html" class="btn btn-secondary-custom btn-sm mt-3 align-self-start">Get in Touch <i class="bi bi-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teacher Bio Section -->
+  <section class="py-5" style="background-color: var(--card-bg);">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5 text-center" data-aos="fade-right">
+          <img src="assets/images/teacher.jpg" alt="CBSE CS Teacher" class="img-fluid rounded-4 shadow-lg border border-secondary-subtle" style="max-height: 400px; object-fit: cover;">
+        </div>
+        <div class="col-lg-7" data-aos="fade-left">
+          <span class="feature-badge">About the Instructor</span>
+          <h2 class="display-6 fw-bold text-main mb-3">Hi, I'm your Computer Science Guide</h2>
+          <p class="text-muted mb-4">
+            With over 10 years of experience teaching CBSE Computer Science (Code 083), I help students navigate the transition from visual interfaces to algorithmic problem solving. My core aim is to dismantle complex technical theories into digestible, hands-on programming projects.
+          </p>
+          <p class="text-muted mb-4">
+            Under my guidance, hundreds of students have achieved scores of 95+ in their board exams, going on to pursue computer science degrees at top-tier international and national institutions.
+          </p>
+          
+          <div class="row g-3 mb-4">
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-mortarboard-fill text-primary fs-3"></i>
+                <div>
+                  <h6 class="mb-0 text-main fw-bold">M.Tech (CS) / B.Ed</h6>
+                  <small class="text-muted">Academic Credentials</small>
+                </div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-people-fill text-secondary fs-3"></i>
+                <div>
+                  <h6 class="mb-0 text-main fw-bold">1500+ Students</h6>
+                  <small class="text-muted">Mentored Globally</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <a href="contact.html" class="btn btn-primary-custom"><i class="bi bi-telephone-outbound me-2"></i>Schedule a Doubt Session</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dynamic Announcements Preview Section -->
+  <section class="py-5 my-4">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end mb-5 flex-wrap gap-3">
+        <div data-aos="fade-right">
+          <h2 class="h1 fw-bold text-main">Latest Notice Board</h2>
+          <p class="text-muted mb-0">Stay informed about schedules, mock practicals, board guidelines, and weekly targets.</p>
+        </div>
+        <a href="announcements.html" class="btn btn-secondary-custom d-flex align-items-center gap-1" data-aos="fade-left">View All Timeline <i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <div class="row g-4" id="homeAnnouncements">
+        <!-- Rendered dynamically by main.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Banner Section -->
+  <section class="py-5 text-center position-relative overflow-hidden" style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.15) 0%, rgba(6, 182, 212, 0.15) 100%);">
+    <div class="container position-relative" style="z-index: 1;">
+      <div class="row g-4">
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="0">
+          <h2 class="display-5 fw-extrabold text-primary mb-1">98%</h2>
+          <p class="text-muted fw-semibold small uppercase mb-0">Success Rate</p>
+        </div>
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="50">
+          <h2 class="display-5 fw-extrabold text-secondary mb-1">500+</h2>
+          <p class="text-muted fw-semibold small uppercase mb-0">Python Codes Compiled</p>
+        </div>
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="100">
+          <h2 class="display-5 fw-extrabold text-primary mb-1">45+</h2>
+          <p class="text-muted fw-semibold small uppercase mb-0">Full Syllabus Mock Tests</p>
+        </div>
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="150">
+          <h2 class="display-5 fw-extrabold text-secondary mb-1">100/100</h2>
+          <p class="text-muted fw-semibold small uppercase mb-0">Highest Board Grade</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Injected Footer -->
+  <footer></footer>
+
+  <!-- CDNs: Bootstrap JS Bundle, AOS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true
+    });
+  </script>
+
+  <!-- Custom Scripts -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

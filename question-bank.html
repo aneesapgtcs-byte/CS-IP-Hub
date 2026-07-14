@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Question Bank | CBSE Computer Science Portal</title>
+  <meta name="description" content="Practice interactive Multiple Choice Questions (MCQs), study standard Python algorithms, practice SQL databases, and review CBSE Board PYQs.">
+  <meta name="keywords" content="CBSE Computer Science MCQs, Python programming questions, CBSE Case Studies networks, CBSE CS board paper answers">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✏️</text></svg>">
+
+  <!-- CDNs: Bootstrap, Icons, AOS, Google Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet">
+  
+  <!-- Custom Styling -->
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Injected Header/Navbar -->
+  <header></header>
+
+  <!-- Title/Header Banner -->
+  <section class="py-5 mt-5 bg-gradient-header" style="background: var(--hero-glow); padding-top: 100px !important;">
+    <div class="container text-center pt-4" data-aos="fade-down">
+      <span class="feature-badge"><i class="bi bi-question-diamond"></i> Code &amp; Query Library</span>
+      <h1 class="display-5 fw-bold text-main mb-2">Interactive Question Bank</h1>
+      <p class="text-muted col-md-7 mx-auto">Prepare for your examinations with real board-level problems. Toggle between MCQs, coding practices, case studies, and past papers.</p>
+    </div>
+  </section>
+
+  <!-- Question Bank Toggling Menu and Content -->
+  <section class="py-5">
+    <div class="container">
+      
+      <!-- Sub Nav Tabs (Categorized Filters) -->
+      <div class="text-center mb-5" data-aos="fade-up">
+        <div class="custom-nav-tabs">
+          <button class="nav-link" id="tab-mcq" onclick="renderQuestionBank('mcq')">
+            <i class="bi bi-patch-question me-2"></i>MCQ Quiz
+          </button>
+          <button class="nav-link" id="tab-prog" onclick="renderQuestionBank('programming')">
+            <i class="bi bi-code-slash me-2"></i>Python Codes
+          </button>
+          <button class="nav-link" id="tab-cs" onclick="renderQuestionBank('caseStudy')">
+            <i class="bi bi-diagram-3 me-2"></i>Case Studies
+          </button>
+          <button class="nav-link" id="tab-pyq" onclick="renderQuestionBank('pyq')">
+            <i class="bi bi-award me-2"></i>Board PYQs
+          </button>
+        </div>
+      </div>
+
+      <!-- Question Contents Container -->
+      <div id="qbContent">
+        <!-- Rendered dynamically by main.js -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Injected Footer -->
+  <footer></footer>
+
+  <!-- CDNs: Bootstrap JS Bundle, AOS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true
+    });
+  </script>
+
+  <!-- Custom Scripts -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
